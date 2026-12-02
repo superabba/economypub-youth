@@ -1,0 +1,32 @@
+{
+  "style": "news-package",
+  "label": "방송 뉴스 패키지",
+  "reason": "오늘의 이슈와 현재 상태를 방송 뉴스 브리핑처럼 정리하는 주제",
+  "duration": 42.76083333333332,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    4.12,
+    10.38,
+    16.77,
+    23.03,
+    28.86,
+    34.47,
+    40.29
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/josh-woodward-once-tomorrow-instrumental-version.m4a",
+    "credit": "🎵 Once Tomorrow (Instrumental Version) - Josh Woodward (CC BY 3.0, 편집) http://freemusicarchive.org/music/Josh_Woodward/Breadcrumbs/JoshWoodward-Breadcrumbs-NoVox-09-OnceTomorrow"
+  },
+  "narration": [
+    "서울 청년 AI 이용권, 지금 신청이 열렸는지 먼저 정리해 드립니다.",
+    "서울시는 청년에게 생성형 AI 서비스 이용권을 1년간 제공하겠다고 밝혔습니다.",
+    "2027년도 예산안에 청년 50만 명 규모로 266억 원이 편성됐습니다.",
+    "다만 예산안은 시의회 심의 대상이고, 9월 추경에서는 감액 된 적이 있습니다.",
+    "대상 연령은 보도마다 표현이 달라서 정식 공고가 나와야 확정됩니다.",
+    "서울시 공식 보도자료와 청년몽땅정보통에서 공고를 확인해 두세요.",
+    "신청 전에는 사칭 문자를 조심하시고, 저장해 두고 공고를 기다려 주세요."
+  ],
+  "cards": []
+}
