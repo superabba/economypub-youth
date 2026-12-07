@@ -1,0 +1,34 @@
+{
+  "style": "caption-news",
+  "label": "뉴스 캡션",
+  "reason": "2027년에 새로 신설되는 제도 소식을 전하는 주제",
+  "duration": 39.441729166666654,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    3.91,
+    9.11,
+    14.82,
+    20.28,
+    24.96,
+    28.95,
+    33.98,
+    37.82
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/jason-shaw-running-waters.m4a",
+    "credit": "🎵 RUNNING WATERS - Jason Shaw (CC BY 3.0, 편집) http://freemusicarchive.org/music/Jason_Shaw/Audionautix_Acoustic/RUNNING_WATERS______________2-46"
+  },
+  "narration": [
+    "취업 경험이 없어도 받을 수 있는 청년 첫취업지원제도, 확인해 볼까요.",
+    "2027년에 새로 만들어지는 것으로 보도된 신설 제도입니다.",
+    "진로 탐색부터 훈련, 일 경험, 알선까지 연계 지원하는 방향입니다.",
+    "구직촉진수당은 예산안 기준 월 65만 원으로 오르는 방향이에요.",
+    "세부 요건과 시작 시기는 공고 확인이 꼭 필요합니다.",
+    "지금은 현재 제도의 요건을 미리 살펴보세요.",
+    "정리하면 수치는 예산안 기준, 세부는 공식 공고가 기준입니다.",
+    "저장해 두고 공고가 뜨면 확인하세요."
+  ],
+  "cards": []
+}
