@@ -1,0 +1,32 @@
+{
+  "style": "caption-news",
+  "label": "뉴스 캡션",
+  "reason": "2027년 1월 시행을 앞둔 새 제도 소식",
+  "duration": 36.832354166666654,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    3.08,
+    8.47,
+    14.45,
+    20.23,
+    24.76,
+    29.24,
+    34.49
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/andy-g-cohen-a-human-being.m4a",
+    "credit": "🎵 A Human Being - Andy G. Cohen (CC BY 4.0, 편집) http://freemusicarchive.org/music/Andy_G_Cohen/Through_The_Lens/Andy_G_Cohen_-_A_Human_Being"
+  },
+  "narration": [
+    "국민연금 첫 보험료를 국가가 내주는 제도가 시작됩니다.",
+    "2027년 1월 이후 만 18세가 되는 2009년생부터 대상입니다.",
+    "첫 한 달 치 보험료 전액을 지원하고, 금액은 약 4만 원대로 보도됐습니다.",
+    "생일 석 달 전부터 신청할 수 있고, 지금은 사전신청을 받고 있습니다.",
+    "본인뿐 아니라 부모도 대신 신청할 수 있습니다.",
+    "해외 거주자와 다른 연금 가입자 등은 제외되니 확인하세요.",
+    "세부 기준은 국민연금공단 고객센터 1355에서 확인하세요."
+  ],
+  "cards": []
+}
