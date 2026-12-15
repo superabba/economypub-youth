@@ -1,0 +1,40 @@
+{
+  "image_urls": [
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/blog_01.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/blog_02.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/blog_03.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/blog_04.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/blog_05.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/blog_06.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/blog_07.jpg"
+  ],
+  "threads_image_urls": [
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/frame_01.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/frame_02.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/frame_03.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/frame_04.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/frame_05.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/frame_06.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/frame_07.jpg"
+  ],
+  "video_urls": [
+    "https://cdn.jsdelivr.net/gh/superabba/economypub-youth@85c655a94a553b9be1769b6d96e9372c665030e1/images/8973ee2d/reel.mp4",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/reel.mp4"
+  ],
+  "reel_cover_url": "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/8973ee2d/reel_cover.jpg",
+  "posts": {
+    "reels": {
+      "media_id": "17936208804162377",
+      "permalink": "https://www.instagram.com/reel/Dg89jb4hNyh/"
+    },
+    "threads": {
+      "media_id": "17904695565655158",
+      "permalink": "https://www.threads.com/@economypub/post/Dg89soJoNHq"
+    },
+    "youtube": {
+      "media_id": "VR5QKXNaaj8",
+      "permalink": "https://youtube.com/shorts/VR5QKXNaaj8"
+    }
+  },
+  "failures": []
+}
