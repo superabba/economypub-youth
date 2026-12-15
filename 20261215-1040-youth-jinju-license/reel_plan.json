@@ -1,0 +1,32 @@
+{
+  "style": "transit-map",
+  "label": "지하철 노선도",
+  "reason": "대상 확인부터 신청까지 순서대로 짚는 주제",
+  "duration": 32.598729166666665,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    3.22,
+    7.95,
+    12.46,
+    17.16,
+    22.03,
+    26.61,
+    30.72
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/andy-g-cohen-a-human-being.m4a",
+    "credit": "🎵 A Human Being - Andy G. Cohen (CC BY 4.0, 편집) http://freemusicarchive.org/music/Andy_G_Cohen/Through_The_Lens/Andy_G_Cohen_-_A_Human_Being"
+  },
+  "narration": [
+    "진주시가 면허를 딴 청년에게 최대 10만 원을 돌려줍니다.",
+    "대상은 진주시에 계속 살아온 2007·2008년생입니다.",
+    "생애 한 번, 모바일 진주사랑상품권으로 받습니다.",
+    "올해 1월 이후 딴 1종, 2종 보통 면허가 해당됩니다.",
+    "2007년생은 면허 취득 기한이 12월 31일까지입니다.",
+    "예산이 떨어지면 끝나는 선착순이라 서두르는 게 좋습니다.",
+    "신청은 진주시 청년 온라인 플랫폼에서 하세요."
+  ],
+  "cards": []
+}
