@@ -1,0 +1,32 @@
+{
+  "style": "blueprint",
+  "label": "청사진 도면",
+  "reason": "대상 요건과 한도, 절차를 단계별로 짚는 주제",
+  "duration": 34.72270833333333,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    3.74,
+    8.35,
+    12.63,
+    17.65,
+    22.92,
+    28.59,
+    32.93
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/josh-woodward-once-tomorrow-instrumental-version.m4a",
+    "credit": "🎵 Once Tomorrow (Instrumental Version) - Josh Woodward (CC BY 3.0, 편집) http://freemusicarchive.org/music/Josh_Woodward/Breadcrumbs/JoshWoodward-Breadcrumbs-NoVox-09-OnceTomorrow"
+  },
+  "narration": [
+    "농식품 분야 대학생에게 등록금 전액과 250만 원을 지원합니다.",
+    "신청은 내년 1월 5일 오후 5시까지 받습니다.",
+    "1학기에는 모두 740명을 선발할 계획입니다.",
+    "일반대학은 3학년 이상이고, 나이는 만 40세 미만이어야 합니다.",
+    "직전 학기 12학점 이상, 성적은 70점 이상이 필요합니다.",
+    "졸업 뒤에는 받은 기간만큼 농림축산식품 분야에서 의무 종사합니다.",
+    "신청은 농어촌희망재단 누리집에서 하세요."
+  ],
+  "cards": []
+}
