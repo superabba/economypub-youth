@@ -1,0 +1,34 @@
+{
+  "style": "blueprint",
+  "label": "청사진 도면",
+  "reason": "대상·한도·신청 단계가 도면처럼 정리되는 요건형 주제라서",
+  "duration": 39.09908333333333,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    3.09,
+    7.87,
+    13.45,
+    19.37,
+    24.5,
+    29.21,
+    33.71,
+    37.4
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/kevin-macleod-backed-vibes-clean.m4a",
+    "credit": "🎵 Backed Vibes Clean - Kevin MacLeod (CC BY 3.0, 편집) http://freemusicarchive.org/music/Kevin_MacLeod/Jazz_Sampler/Backed_Vibes_Clean_1973"
+  },
+  "narration": [
+    "청년 햇살론유스, 신청 전에 요건부터 확인하세요.",
+    "서민금융진흥원이 보증하고 은행이 내주는 보증부 대출입니다.",
+    "대상은 만 34세 이하, 연소득 3,500만 원 이하 청년입니다.",
+    "한도는 평생 기준 1,200만 원 이내이고, 전액 갚아도 재대출은 안 됩니다.",
+    "사회적 배려 대상 청년은 금리 우대를 받을 수 있습니다.",
+    "신청은 보증서를 먼저 받고 은행에서 대출을 실행합니다.",
+    "금리와 은행은 바뀔 수 있으니 신청 직전에 확인하세요.",
+    "빌리기 전에 상환 계획부터 세워 보세요."
+  ],
+  "cards": []
+}
