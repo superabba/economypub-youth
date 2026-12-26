@@ -1,0 +1,42 @@
+{
+  "image_urls": [
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/blog_01.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/blog_02.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/blog_03.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/blog_04.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/blog_05.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/blog_06.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/blog_07.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/blog_08.jpg"
+  ],
+  "threads_image_urls": [
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/frame_01.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/frame_02.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/frame_03.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/frame_04.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/frame_05.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/frame_06.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/frame_07.jpg",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/frame_08.jpg"
+  ],
+  "video_urls": [
+    "https://cdn.jsdelivr.net/gh/superabba/economypub-youth@f1ce15bc8051d0f70ea9f01b95468a899d60e764/images/ce1b1c44/reel.mp4",
+    "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/reel.mp4"
+  ],
+  "reel_cover_url": "https://raw.githubusercontent.com/superabba/economypub-youth/drafts/images/ce1b1c44/reel_cover.jpg",
+  "posts": {
+    "reels": {
+      "media_id": "17919777600561724",
+      "permalink": "https://www.instagram.com/reel/DhZSU1lqcfZ/"
+    },
+    "threads": {
+      "media_id": "18015078383779664",
+      "permalink": "https://www.threads.com/@economypub/post/DhZSeOakdEE"
+    },
+    "youtube": {
+      "media_id": "QuuAn2-BCKE",
+      "permalink": "https://youtube.com/shorts/QuuAn2-BCKE"
+    }
+  },
+  "failures": []
+}
