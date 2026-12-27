@@ -1,0 +1,32 @@
+{
+  "style": "blueprint",
+  "label": "청사진 도면",
+  "reason": "자격 요건과 접수 절차를 도면처럼 정리하는 주제",
+  "duration": 33.93272916666666,
+  "fps": 30,
+  "rate": "+0%",
+  "frames": [
+    3.02,
+    7.96,
+    13.01,
+    18.25,
+    23.52,
+    28.5,
+    32.26
+  ],
+  "music": {
+    "mood": "warm",
+    "track": "warm/josh-woodward-once-tomorrow-instrumental-version.m4a",
+    "credit": "🎵 Once Tomorrow (Instrumental Version) - Josh Woodward (CC BY 3.0, 편집) http://freemusicarchive.org/music/Josh_Woodward/Breadcrumbs/JoshWoodward-Breadcrumbs-NoVox-09-OnceTomorrow"
+  },
+  "narration": [
+    "경기도기숙사 입사생 모집, 일정부터 확인하세요.",
+    "대상은 경기도에 사는 대학생과 15세에서 39세 청년입니다.",
+    "청년 접수는 1월 4일부터 13일 오후 5시까지입니다.",
+    "월 입사비는 20만에서 25만 원, 아침 저녁 식사가 나옵니다.",
+    "청년은 소득, 독립계획서, 면접을 합산해 뽑습니다.",
+    "합격 발표는 2월 16일, 입사는 27일부터입니다.",
+    "저장해 두고 공고문을 꼭 확인하세요."
+  ],
+  "cards": []
+}
